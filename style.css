@@ -125,7 +125,7 @@
       color: white;
       text-align: center;
       padding: 15px;
-      margin-top: 40px;
+      margin-top: 14.3%;
     }
 
     /* Botões */
@@ -217,4 +217,12 @@
   .conteudo img{
     height: 220px;
   }
+}
+
+.card a{
+  text-decoration: none;
+}
+
+.card button{
+  color: white;
 }
